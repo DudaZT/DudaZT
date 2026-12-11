@@ -1,59 +1,118 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=836FFF&height=120&section=header"/>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFFFFF&size=35&center=true&vCenter=true&width=1000&lines=Olá,+Meu+nome+é+Maria+Eduarda;Tenho+24+anos+;Sou+formada+em+Técnico+de+Informática;Cursando+Análise+e+Desenvolvimento+de+Sistemas;Seja+Bem-Vindo!+:%29)](https://git.io/typing-svg)
-
-&nbsp;&nbsp;&nbsp;
-
-<p align="center">Eu 💜 resolver grandes desafios usando tecnologia. <br><br> Sou apaixonada por descobrir coisas novas e usá-las para criar soluções de alta qualidade. Fique à vontade para entrar em contato! 😉</p>&nbsp;
-<br><br><br><br>
-
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=DudaZT&show_icons=true&count_private=true&hide_border=true&title_color=836FFF&icon_color=836FFF&text_color=c9d1d9&bg_color=0d1117" alt="Maria Eduarda github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DudaZT&layout=compact&hide_border=true&title_color=836FFF&text_color=c9d1d9&bg_color=0d1117" />
-</div>
- 
- &nbsp;
- &nbsp;
-
-<br><br><br><br>
-
-## My Skills
-
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)&nbsp;
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)&nbsp;
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)&nbsp;
-![ORACLE](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=black)&nbsp;
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)&nbsp;
-![Json](https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white)&nbsp;
-![MICROSOFT OFFICE](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)&nbsp;
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;
-![TRELLO](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)&nbsp;
-![VIRTUAL BOX](https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=VirtualBox&logoColor=white)&nbsp;
-
-<br><br><br><br>
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
-
-&nbsp;
-&nbsp;
-<br><br><br><br><br><br><br><br><br><br><br><br>
-## Contacts:
-
-<a href="https://www.instagram.com/maariia.eduarda" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/mariaeduardazanetti/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"  target="_blank"></a> 
-  
-<br><br><br><br><br><br>
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=836FFF&height=120&section=header"/>
 
 <div align="center">
-<br><p align="center"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{DudaZT}/count.svg" /></p> 
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=836FFF&center=true&vCenter=true&width=650&lines=Desenvolvedora+Full+Stack+%F0%9F%92%BB;Formada+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;T%C3%A9cnica+em+Inform%C3%A1tica;Apaixonada+por+tecnologia+%E2%9C%A8)](https://git.io/typing-svg)
+
 <br>
+
+**Desenvolvedora Full Stack | Python | Django | PostgreSQL**
+
+<br>
+
+Sou apaixonada por tecnologia e por transformar ideias em soluções através da programação. 💜
+
+Sou formada em **Análise e Desenvolvimento de Sistemas** e **Técnica em Informática**. Trabalho com desenvolvimento de software, principalmente utilizando Python e Django.
+
+Gosto de aprender novas tecnologias, resolver problemas e desenvolver soluções que façam a diferença.
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DudaZT)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariaeduardazanetti/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maariia.eduarda)
+
 </div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=836FFF&height=120&section=footer"/>
+---
+
+## 🎓 Formação acadêmica
+
+- **Análise e Desenvolvimento de Sistemas** — IFSP — Concluído em 2026.
+  
+- **Técnico em Informática** — IFSP — Concluído em 2023.
+
+---
+
+## 💻 Tecnologias e ferramentas
+
+**Linguagens de programação**
+
+![Python](https://img.shields.io/badge/Python-836FFF?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-836FFF?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-836FFF?style=for-the-badge&logo=javascript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-836FFF?style=for-the-badge&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C-836FFF?style=for-the-badge&logo=c&logoColor=white)
+
+**Backend e desenvolvimento web**
+
+![Django](https://img.shields.io/badge/Django-836FFF?style=for-the-badge&logo=django&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-836FFF?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-836FFF?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-836FFF?style=for-the-badge&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-836FFF?style=for-the-badge&logo=jquery&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-836FFF?style=for-the-badge&logo=json&logoColor=white)
+
+**Banco de dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-836FFF?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-836FFF?style=for-the-badge&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-836FFF?style=for-the-badge&logo=oracle&logoColor=white)
+
+**DevOps e versionamento**
+
+![Git](https://img.shields.io/badge/Git-836FFF?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-836FFF?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-836FFF?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-836FFF?style=for-the-badge&logo=linux&logoColor=white)
+
+**Ferramentas de desenvolvimento**
+
+![VS Code](https://img.shields.io/badge/VS_Code-836FFF?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-836FFF?style=for-the-badge&logo=pycharm&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-836FFF?style=for-the-badge&logo=postman&logoColor=white)
+![DBeaver](https://img.shields.io/badge/DBeaver-836FFF?style=for-the-badge&logo=dbeaver&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-836FFF?style=for-the-badge&logo=trello&logoColor=white)
+
+**Game Development**
+
+![Godot](https://img.shields.io/badge/Godot-836FFF?style=for-the-badge&logo=godotengine&logoColor=white)
+
+---
+
+## 🚀 Projetos em destaque
+
+Tenho interesse em desenvolver soluções que envolvam desenvolvimento web, automação, banco de dados e tecnologia.
+
+Confira meus repositórios e projetos no GitHub:
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/Explorar%20meus%20projetos-836FFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DudaZT?tab=repositories)
+
+</div>
+
+---
+
+## 📈 Minhas contribuições
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=DudaZT&label=VISITAS%20AO%20PERFIL&color=836FFF&style=flat)
+
+</div>
+
+---
+
+## 📫 Vamos conversar?
+
+<div align="center">
+
+Estou sempre aberta a conhecer pessoas, compartilhar conhecimentos e descobrir novas oportunidades!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maria%20Eduarda-836FFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariaeduardazanetti/)
+[![Instagram](https://img.shields.io/badge/Instagram-@maariia.eduarda-836FFF?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maariia.eduarda)
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=836FFF&height=120&section=footer"/>
